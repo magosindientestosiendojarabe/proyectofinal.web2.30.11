@@ -1,0 +1,18 @@
+<div class="d-flex flex-column min-vh-100">
+<app-navbar>
+  <a routerLink="/"
+routerLinkActive="active"
+[routerLinkActiveOptions]="{ exact: true }"
+class="nav-link">Inicio</a>
+<a routerLink="/productos"
+routerLinkActive="active"
+class="nav-link">Productos</a>
+<a routerLink="/contacto"
+routerLinkActive="active"
+class="nav-link">Contacto</a>
+</app-navbar>
+<main class="flex-grow-1">
+  <router-outlet></router-outlet>
+</main>
+<app-footer></app-footer>
+</div>

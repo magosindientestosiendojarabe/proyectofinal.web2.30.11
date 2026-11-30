@@ -1,0 +1,85 @@
+
+.contacto-container {
+  background-color: #f4f4f4;
+  min-height: 750px;
+  font-family: Arial, sans-serif;
+  padding: 40px 0;
+}
+
+.contacto-container h1 {
+  color: #001f5b;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.contacto-container p {
+  color: #555;
+  font-size: 18px;
+}
+
+.formulario {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  min-height: 580px;
+}
+
+.formulario .card-header {
+  background-color: #001f5b;
+  color: #ffdf00;
+  padding: 25px;
+  border-bottom: 5px solid #ffdf00;
+}
+
+.formulario .card-header h3 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.formulario .card-body {
+  padding: 40px;
+}
+
+.form-label {
+  color: #001f5b;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 7px;
+  padding: 15px;
+  font-size: 16px;
+  min-height: 55px;
+  width: 100%;
+}
+
+textarea.form-control {
+  min-height: 180px;
+  resize: vertical;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #ffdf00;
+  box-shadow: 0 0 5px #ffdf00;
+}
+
+.btn-boca {
+  background-color: #001f5b;
+  color: #ffdf00;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 17px;
+  border-radius: 7px;
+  border: none;
+  width: 100%;
+  transition: 0.3s;
+}
+
+.btn-boca:hover {
+  background-color: #ffdf00;
+  color: #001f5b;
+}

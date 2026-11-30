@@ -1,0 +1,22 @@
+<div class="container py-5">
+    <h2 class="mb-4" nuestros productos></h2>
+
+    @if (mensajeCarrito){
+    <div class="alert alert-succes">{{mensajeCarrito}}</div>
+    }
+
+
+    @if (productos.length > 0) {
+    <div class="row g-4">
+        @for(p of productos;track p.id) {
+        <div class="col- md-4">
+            <app-producto-card [producto]="p" (agregarAlCarrito)="onAgregar($event)">
+            </app-producto-card>
+        </div>
+        }
+    </div>
+    } @else {
+    <p class="text-muted">no hay productos disponibles por el momento</p>
+    }
+
+</div>

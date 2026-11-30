@@ -1,0 +1,52 @@
+
+.inicio {
+  font-family: Arial, sans-serif;
+}
+
+.hero {
+  background: linear-gradient(135deg, #001f5b, #0645a0);
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  border-bottom: 8px solid #ffdf00;
+}
+
+.contenido h1 {
+  color: #ffdf00;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.contenido h2 {
+  color: white;
+  font-size: 32px;
+  margin: 20px 0;
+}
+
+.contenido p {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+.enlaces {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 30px;
+}
+
+.enlaces a {
+  color: #ffdf00;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.enlaces a:hover {
+  color: white;
+  text-decoration: underline;
+}
